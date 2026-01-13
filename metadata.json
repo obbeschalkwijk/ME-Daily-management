@@ -1,0 +1,7 @@
+{
+  "name": "EngFlow Accountability Board",
+  "description": "A high-performance digital daily management board for manufacturing engineering teams, featuring task tracking, 30-day timelines, and AI-powered project insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
